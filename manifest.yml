@@ -21,21 +21,21 @@ dependencies:
   source: http://nginx.org/download/nginx-1.30.8.tar.gz
   source_sha256: f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1
 - name: nginx
-  version: 1.31.10
-  uri: https://buildpacks.cloudfoundry.org/dependencies/nginx-static/nginx-static_1.31.10_linux_x64_cflinuxfs4_5bd70aad.tgz
-  sha256: 5bd70aad7fe3c20e479eeed2c27e8a5b2fc48b45db76350534b2e5edd02a1db1
+  version: 1.31.11
+  uri: https://buildpacks.cloudfoundry.org/dependencies/nginx-static/nginx-static_1.31.11_linux_x64_cflinuxfs4_419512c8.tgz
+  sha256: 419512c84aef99c097f83e5999131e9baf591a814176a8b902153c91fc2dcd76
   cf_stacks:
   - cflinuxfs4
-  source: http://nginx.org/download/nginx-1.31.10.tar.gz
-  source_sha256: a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3
+  source: http://nginx.org/download/nginx-1.31.11.tar.gz
+  source_sha256: 70a9423c0adb82c6092ce2aed7b724c0fb5a50ca15749b1be36f5d76eb19915e
 - name: nginx
-  version: 1.31.10
-  uri: https://buildpacks.cloudfoundry.org/dependencies/nginx-static/nginx-static_1.31.10_linux_x64_cflinuxfs5_49fe724a.tgz
-  sha256: 49fe724a0b3cb4e07d55d38e67d5e8c1e56cad927903ac6c2c22c8315fc3af76
+  version: 1.31.11
+  uri: https://buildpacks.cloudfoundry.org/dependencies/nginx-static/nginx-static_1.31.11_linux_x64_cflinuxfs5_ad41eb0a.tgz
+  sha256: ad41eb0a59abe8487fa04d3ca1b59bd793d17a0f3165cd0ad2c9422dfcad8755
   cf_stacks:
   - cflinuxfs5
-  source: http://nginx.org/download/nginx-1.31.10.tar.gz
-  source_sha256: a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3
+  source: http://nginx.org/download/nginx-1.31.11.tar.gz
+  source_sha256: 70a9423c0adb82c6092ce2aed7b724c0fb5a50ca15749b1be36f5d76eb19915e
 pre_package: scripts/build.sh
 include_files:
 - CHANGELOG
